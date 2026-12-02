@@ -1,4 +1,4 @@
-{ settings, ... }:
+{ settings, pkgs, ... }:
 {
   users.users.${settings.username} = {
     isNormalUser = true;
@@ -18,26 +18,30 @@
     HandleLidSwitchDocked = "ignore";
   };
 
-  systemd.services.sys-monitor-api = {
-    description = "Python System Monitoring API";
+  systemd.services.sys-monitor-api =
+    let
+      monitorPython = pkgs.python3.withPackages (pythonPackages: [ pythonPackages.psutil ]);
+    in
+    {
+      description = "Python System Monitoring API";
 
-    after = [ "network-online.target" ];
-    wants = [ "network-online.target" ];
-    wantedBy = [ "multi-user.target" ];
+      after = [ "network-online.target" ];
+      wants = [ "network-online.target" ];
+      wantedBy = [ "multi-user.target" ];
 
-    serviceConfig = {
-      Type = "simple";
-      User = "${settings.username}";
-      WorkingDirectory = "/home/${settings.username}/system-monitor-api";
-      
-      ExecStart = "/home/${settings.username}/system-monitor-api/.venv/bin/python3 /home/${settings.username}/system-monitor-api/system-monitor.py";
+      serviceConfig = {
+        Type = "simple";
+        User = "${settings.username}";
+        WorkingDirectory = "/home/${settings.username}/system-monitor-api";
 
-      Restart = "always";
-      RestartSec = 5;
+        ExecStart = "${monitorPython}/bin/python3 /home/${settings.username}/system-monitor-api/system-monitor.py";
 
-      NoNewPrivileges = true;
-      PrivateTmp = true;
-    };
+        Restart = "always";
+        RestartSec = 5;
+
+        NoNewPrivileges = true;
+        PrivateTmp = true;
+      };
   };
 
 }
