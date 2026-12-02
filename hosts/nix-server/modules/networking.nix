@@ -17,6 +17,7 @@ in
     networkmanager.enable = false;
 
     interfaces.enp2s0.useDHCP = false;
+    dhcpcd.enable = false;
 
     interfaces.enp2s0.ipv4.addresses = [
       {
