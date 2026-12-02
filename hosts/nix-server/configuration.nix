@@ -1,4 +1,4 @@
-{ inputs, ... }:
+{ inputs, settings,... }:
 
 {
   imports = [
@@ -8,5 +8,5 @@
 
   ];
 
-  system.stateVersion = "26.05";
+  system.stateVersion = settings.systemVersion;
 }
