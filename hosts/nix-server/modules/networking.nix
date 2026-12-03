@@ -16,8 +16,8 @@ in
 
     networkmanager.enable = false;
 
-    interfaces.enp2s0.useDHCP = false;
-    dhcpcd.enable = true;
+    dhcpcd.enable = false;
+    useDHCP = false;
 
     interfaces.enp2s0.ipv4.addresses = [
       {
@@ -37,6 +37,9 @@ in
       enable = false;
     };
   };
+
+  # Manages DNS
+  services.resolved.enable = true;
 
   services.tailscale = {
     enable = true;
