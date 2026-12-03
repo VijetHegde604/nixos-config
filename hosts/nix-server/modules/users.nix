@@ -24,6 +24,7 @@
     in
     {
       description = "Python System Monitoring API";
+      path = [ pkgs.iproute2 ];
 
       after = [ "network-online.target" ];
       wants = [ "network-online.target" ];
