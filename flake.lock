@@ -188,11 +188,11 @@
         "utils": "utils"
       },
       "locked": {
-        "lastModified": 1796901829,
-        "narHash": "sha256-V5gqPXJcPYIBwEVB6NWU9qYQIXgS5Q3pohCDPkKuiqM=",
+        "lastModified": 1796983410,
+        "narHash": "sha256-CD0mapqB8+KV09PjqG447+4SVVroYr42o04B1sIIm14=",
         "owner": "schembriaiden",
         "repo": "helium-browser-nix-flake",
-        "rev": "7810311b5738bc2450752444ec8a1447fa6fa512",
+        "rev": "7f83f596613003e1ab4c2d5e9fda4dbf1de7ed2b",
         "type": "github"
       },
       "original": {
@@ -734,11 +734,11 @@
         "systems": "systems_3"
       },
       "locked": {
-        "lastModified": 1796932671,
-        "narHash": "sha256-bOSdEE0y4a/innpkjMDKFz1HWzbT7ByKhZBa5B03wF4=",
+        "lastModified": 1796980748,
+        "narHash": "sha256-E/7wJAH+Y2Ol3RXtDNFFC8xUxrK2sxVuENXmevSFwho=",
         "owner": "vicinaehq",
         "repo": "vicinae",
-        "rev": "8767f20193f9e99fa46e51878dd4a2dbb41425a7",
+        "rev": "a3fd2884405104e679b134c5fe1259298e17d68d",
         "type": "github"
       },
       "original": {
