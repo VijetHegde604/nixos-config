@@ -20,7 +20,7 @@
 
   gaming = false;
 
-  ollama = true;
+  ollama = false;
 
   fingerprint = true;
 
