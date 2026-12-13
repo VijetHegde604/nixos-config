@@ -19,7 +19,7 @@
       options = [ "subvol=@" ];
     };
 
-  boot.initrd.luks.devices."root".device = "/dev/disk/by-uuid/e107f2cf-5139-4b69-82d8-b64b59147f60";
+  boot.initrd.luks.devices."root".device = "/dev/disk/by-uuid/f5eae758-1600-4a04-a647-1c04117f8c2b";
 
   fileSystems."/boot" =
     { device = "/dev/disk/by-uuid/12CE-A600";
