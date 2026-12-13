@@ -175,7 +175,7 @@
   "radiusMode": "scale",
   "currentThemeName": "dynamic",
   "currentThemeCategory": "dynamic",
-  "matugenSpec": "2025",
+  "matugenSpec": "dms",
   "matugenScheme": "scheme-tonal-spot",
   "dashCards": [
     {
@@ -409,5 +409,6 @@
   "batteryMonitorTimeout": 300,
   "batteryPostLockMonitorTimeout": 300,
   "batterySuspendTimeout": 900,
-  "audioShowStreamDevices": false
+  "audioShowStreamDevices": false,
+  "matugenSourceMode": "value"
 }
