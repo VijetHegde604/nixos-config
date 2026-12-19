@@ -51,8 +51,13 @@
 
   xdg.portal = {
     enable = true;
-    extraPortals = with pkgs; [ xdg-desktop-portal-gtk ];
+    extraPortals = with pkgs; [
+      xdg-desktop-portal-gtk
+      xdg-desktop-portal-gnome
+    ];
+
     xdgOpenUsePortal = true;
+
     config = lib.mkIf (settings.desktopEnvironment == "umbriel-noctalia") {
       common = {
         default = "gtk";
