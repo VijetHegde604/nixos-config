@@ -75,11 +75,14 @@
   services.flatpak = {
     enable = true;
     packages = [
-      {
-        appId = "org.jellyfin.JellyfinDesktop";
-        origin = "flathub";
-      }
+      "org.jellyfin.JellyfinDesktop"
+      "io.moonfin.moonfin"
     ];
+
+    update.auto = {
+      enable = true;
+      onCalendar = "daily";
+    };
   };
 
   virtualisation.podman = {
