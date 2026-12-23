@@ -76,7 +76,6 @@
     enable = true;
     packages = [
       "org.jellyfin.JellyfinDesktop"
-      "io.moonfin.moonfin"
     ];
 
     update.auto = {
