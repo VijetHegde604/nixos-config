@@ -93,7 +93,11 @@
           "launcherLogoMode": "os",
           "launcherLogoColorOverride": "primary"
         },
-        "workspaceSwitcher",
+        {
+          "id": "workspaceSwitcher",
+          "enabled": true,
+          "showSpecialWorkspaces": true
+        },
         {
           "id": "focusedWindow",
           "enabled": true,
