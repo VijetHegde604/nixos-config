@@ -317,6 +317,22 @@
     "Mod+Shift+U".action.move-workspace-down = [ ];
     "Mod+Shift+I".action.move-workspace-up = [ ];
 
+    # === DMS Scratchpad ===
+    # DMS parks windows on scratchpad workspaces; do not declare those
+    # workspaces in Niri config.
+    "Mod+S" = {
+      action.spawn = [ "dms" "ipc" "call" "scratchpad" "toggle" "" ];
+      hotkey-overlay.title = "Scratchpad";
+    };
+    "Mod+Shift+S" = {
+      action.spawn = [ "dms" "ipc" "call" "scratchpad" "move" "" ];
+      hotkey-overlay.title = "Scratchpad: Move Window";
+    };
+    "Mod+Ctrl+S" = {
+      action.spawn = [ "dms" "ipc" "call" "scratchpad" "restore" ];
+      hotkey-overlay.title = "Scratchpad: Restore Window";
+    };
+
     # === Mouse Wheel Navigation ===
     "Mod+WheelScrollDown" = {
       action.focus-workspace-down = [ ];
