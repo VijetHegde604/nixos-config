@@ -23,4 +23,6 @@
     clean.extraArgs = "--keep 3 --no-direnv";
     flake = settings.configRepoPath;
   };
+
+  documentation.enable = false;  # disable the offline documentation for packages
 }
