@@ -76,6 +76,7 @@
     enable = true;
     packages = [
       "org.jellyfin.JellyfinDesktop"
+      "com.notion.app.desktop.notion"
     ];
 
     update.auto = {
