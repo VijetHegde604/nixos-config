@@ -10,10 +10,6 @@ let
     url = "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/youtube-music.png";
     sha256 = "sha256-2XzJkhMPbmLjuHiD/kIh7qA9B5gZ3Uby60U2nQC2dqI=";
   };
-  notionIcon = pkgs.fetchurl {
-    url = "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/notion.png";
-    sha256 = "1wgnfflmchapad67ic3lrgz6j6xjpnqyxqvyjssnphvdk473cp9q";
-  };
 in
 {
   xdg.desktopEntries = {
@@ -36,16 +32,6 @@ in
       categories = [
         "Audio"
         "Music"
-      ];
-    };
-    "notion" = {
-      name = "Notion";
-      exec = "helium --app=https://app.notion.com";
-      icon = "${notionIcon}";
-      type = "Application";
-      categories = [
-        "Office"
-        "Utility"
       ];
     };
   };
