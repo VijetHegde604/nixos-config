@@ -717,11 +717,11 @@
         "xdg-desktop-portal-umbriel": "xdg-desktop-portal-umbriel"
       },
       "locked": {
-        "lastModified": 1798661884,
-        "narHash": "sha256-JnUGarHWv1mJv6yiGeDfGh+Pl3q7/i2qw5mDX3sZVc8=",
+        "lastModified": 1798673683,
+        "narHash": "sha256-CAOE1N7urGldwPLgA6ATlWTsBl97QRkmY+xfDNtACtY=",
         "owner": "noctalia-dev",
         "repo": "umbriel",
-        "rev": "f4f2e8ab05846503b650c4610f806b07415f6fea",
+        "rev": "07665af2e8e803253334158e4ec497f299f69647",
         "type": "github"
       },
       "original": {
@@ -756,11 +756,11 @@
         "systems": "systems_3"
       },
       "locked": {
-        "lastModified": 1798666076,
-        "narHash": "sha256-C4ky2gyxbgcEAdk1BKBo1KIXPSbneguSyRn6UvwxEyk=",
+        "lastModified": 1798673437,
+        "narHash": "sha256-znah5lI+Dfgh4d5DsZbSKv0NvuCHUw9N/yKFMne3WO8=",
         "owner": "vicinaehq",
         "repo": "vicinae",
-        "rev": "97b23b829f1304cba57f62f67bd9f585fcd88794",
+        "rev": "cc3670abd4c86ee6ea6e67ca835a039580af830d",
         "type": "github"
       },
       "original": {
